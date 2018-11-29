@@ -1,0 +1,1 @@
+The columns of the `itdc.txt` table:
