@@ -12,7 +12,6 @@ Load the sources and `R` packages of the project by typing in the `R` console:
 
 ### Step 3: Define the software used to track the face
 Define the tracking software and the path of the folder where executable files are installed. For `OpenFace`, type:
-oad the sources and R packages of the project by typing in the `R` console:
 > `TRACKING_SOFTWARE <- "OPENFACE";`
 
 > `OPENFACE_DIRECTORY <- "C:/Users/rauzy/Desktop/OpenFace_2.0.5_win_x86";`
