@@ -44,7 +44,7 @@ The command creates a new folder in the `HMAD` directory of path "projects/PROJE
 If you wish to remove/delete a project, please remove manually the corresponding folder in the "projects" directory.
 
 ### 2.2. Run `OpenFace` on the video file
-Once you have defined the variable `PROJECT_NAME` and copie de or dropped the video file corresponding to the project at the root of the "projects/PROJECT_NAME" folder, the video is processed by `OpenFace` by typing in the `R` console:
+Once you have defined the variable `PROJECT_NAME` and copied or dropped the video file corresponding to the project at the root of the "projects/PROJECT_NAME" folder, the video is processed by `OpenFace` by typing in the `R` console:
 
 > `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRECTORY);`
 
