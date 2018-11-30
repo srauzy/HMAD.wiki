@@ -1,8 +1,8 @@
 
 The `HMAD` commands are scripts running in the `R` software. You don't really need however to know very much of the `R` language to execute `HMAD` commands. The three steps for running `HMAD` in `R` are the following:
-* [Initialize the various directory paths](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-1-initialize-directory-paths)
-* [Create a new project and run `OpenFace` on the video file](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-2-create-a-new-project-and-run-openface-on-the-video-file)
-* [Run `HMAD` commands on the `OpenFace` output](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-3-run-hmad-commands-on-the-openface-output)
+1. [Initialize the various directory paths](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-1-initialize-directory-paths)
+2. [Create a new project and run `OpenFace` on the video file](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-2-create-a-new-project-and-run-openface-on-the-video-file)
+3. [Run `HMAD` commands on the `OpenFace` output](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R/_edit#step-3-run-hmad-commands-on-the-openface-output)
 
 # Step 1: Initialize directory paths
 
