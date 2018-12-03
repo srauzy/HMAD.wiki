@@ -4,7 +4,7 @@ The main scope of the `HMAD` project is to provide `R` scripts allowing to detec
 
 The scripts `R` of the `HMAD` project provide therefore an additional layer which propose automatic tools for specific head or facial movements detection task (e.g. eyebrows raising and frowning actions).
 
-The 
+This wiki is organized as follows. The way to install HMAD R scripts and links towards third-party installation are proposed in [[Output description]] . 
 
 devoted dis to provide R scripts
  The task is done ansome spe and pacthe link towards a inner wiki page [[Output description]]
