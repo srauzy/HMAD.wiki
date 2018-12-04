@@ -3,12 +3,6 @@ The script and source codes of the `HMAD` project are written in `R`. So to some
 
 [HMAD-master](https://github.com/srauzy/HMAD/archive/master.zip)
 
-
-Mac : build/bin/FeatureExtraction -device 0
-
-https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-Installation
-UNix/Linux : ./bin/FeatureExtraction
-
 # Third-party installations
 
 ## OpenFace installation
@@ -32,10 +26,20 @@ The OpenFace executable binaries in the OpenFace folder are ready to run! You ca
 
 
 ### Unix/Linux OS:
-https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-installation
+
+Please follow the instructions given by Tadas Baltrušaitis on the [OpenFace Unix/Linux installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-installation) page.
+
+We have not checked the Unix installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the commmand:
+
+`./build/bin/FeatureExtraction -f "samples/changeLighting.wmv" –verbose`
 
 ### Mac OS:
-https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation
+
+Please follow the instructions given by Tadas Baltrušaitis on the [OpenFace Mac installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation) page.
+
+We have not checked the Mac installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the commmand:
+
+`./build/bin/FeatureExtraction -device 0 -f "samples/changeLighting.wmv" –verbose`
 
 ## R installation
 Download the [R software](https://cran.r-project.org/)
