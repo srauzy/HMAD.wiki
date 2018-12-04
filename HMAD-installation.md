@@ -1,5 +1,7 @@
 # HMAD installation
-The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the HMAD scripts and data files structured in the [HMAD-master.zip](https://github.com/srauzy/HMAD/archive/master.zip) folder and unzip it somewhere on your computer (for example on your "Desktop"). 
+The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the `HMAD` scripts and data files structured an zipped in the `HMAD-master` folder and unzip it somewhere on your computer (for example on your "Desktop"). 
+
+Download the zipped folder [HMAD-master.zip](https://github.com/srauzy/HMAD/archive/master.zip)
     
 # Third-party installations
 
