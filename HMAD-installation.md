@@ -9,19 +9,27 @@ Mac : build/bin/FeatureExtraction -device 0
 https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-Installation
 UNix/Linux : ./bin/FeatureExtraction
 
-# Third-party installation
+# Third-party installations
 
 ## OpenFace installation
 
-Download and install the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)) corresponding to your Operating System.
+Download and install the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki) corresponding to your Operating System.
 
-### Windows version:
-Please follow the instruction given page [OpenFace Windows installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-installation) by 
+### Windows OS:
+Please follow the instructions given by Tadas Baltrušaitis on page [OpenFace Windows installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-installation).
 
-### Unix/Linux version:
+We checked the installation procedure for the 32-bits binaries on Windows 10; everything worked fine for us.
+
+During the installation, you will have to download additional model files. This can be done by executing the `download_models.ps1` PowerShell script, see the [OpenFace Model download](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Model-download) page. For user not familiar to Windows commands line, the download procedure requires to open a `cmd.exe` console, to move to the OpenFace folder you unzipped  (by using the `cd` command for example), and to execute the command line:
+
+`powershell -executionpolicy bypass -File download_models.ps1`
+
+Please wait… It will take some amount of time to request and download the data… 
+
+### Unix/Linux OS:
 https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-installation
 
-### Mac version:
+### Mac OS:
 https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation
 
 ## R installation
