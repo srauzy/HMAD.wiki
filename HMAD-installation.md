@@ -1,8 +1,6 @@
 # HMAD installation
-The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the zipped HMAD folder and unzip it somewhere on your computer (for example on your "Desktop"). 
-
-[HMAD-master](https://github.com/srauzy/HMAD/archive/master.zip)
-
+The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the HMAD scripts and data files structured in the [HMAD-master.zip](https://github.com/srauzy/HMAD/archive/master.zip) folder and unzip it somewhere on your computer (for example on your "Desktop"). 
+    
 # Third-party installations
 
 The script and source codes of The `HMAD` project are written in `R`. You will thus need the [R software](https://www.r-project.org/) to be installed in order to run `HMAD` scripts. A second point is that the `HMAD` scripts are an additional layer to face tracking softwares which analyze the raw video signal and perform facial landmark detection. You will need to install one of these solutions (herein the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)).   
