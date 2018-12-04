@@ -39,7 +39,7 @@ If you want to create a new project, feed the variable `PROJECT_NAME` with the n
 and type in the `R` console:
 > `lpl.R.dev.hmad.createNewProject(TRACKING_SOFTWARE, PROJECT_NAME);`
 
-The command creates a new folder in the `HMAD` directory of path "projects/PROJECT_NAME". It is asked afterwards to copy or drop the video file corresponding to the project at the root of this folder.
+The command creates a new folder in the `HMAD-master` directory of path "projects/PROJECT_NAME". It is asked afterwards to copy or drop the video file corresponding to the project at the root of this folder.
 
 If you wish to remove/delete a project, please remove manually the corresponding folder in the "projects" directory.
 
