@@ -33,7 +33,7 @@ The OpenFace executable binaries in the OpenFace folder are ready to run! You ca
 
 Please follow the instructions given by Tadas Baltrušaitis on the [OpenFace Unix/Linux installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Unix-installation) page.
 
-We have not checked the Unix installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the commmand:
+We have not checked the Unix installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the command:
 
 `./build/bin/FeatureExtraction -f "samples/changeLighting.wmv" –verbose`
 
@@ -41,7 +41,7 @@ We have not checked the Unix installation of OpenFace. If your installation is s
 
 Please follow the instructions given by Tadas Baltrušaitis on the [OpenFace Mac installation](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation) page.
 
-We have not checked the Mac installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the commmand:
+We have not checked the Mac installation of OpenFace. If your installation is successfull, it is expected that you can execute from the OpenFace directory the command:
 
 `./build/bin/FeatureExtraction -device 0 -f "samples/changeLighting.wmv" –verbose`
 
