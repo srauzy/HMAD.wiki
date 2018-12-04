@@ -1,5 +1,5 @@
 # HMAD installation
-The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the zipped HMAD folder and unzip it somewhere on your computer (e.g. on the "Desktop" for example). 
+The script and source codes of the `HMAD` project are written in `R`. So to some extents, there is no specific installation procedure. What you have to do is to download the zipped HMAD folder and unzip it somewhere on your computer (for example on your "Desktop"). 
 
 [HMAD-master](https://github.com/srauzy/HMAD/archive/master.zip)
 
@@ -42,7 +42,7 @@ We have not checked the Mac installation of OpenFace. If your installation is su
 `./build/bin/FeatureExtraction -device 0 -f "samples/changeLighting.wmv" –verbose`
 
 ## R installation
-Download the [R software](https://cran.r-project.org/)
+The `HMAD` project is written in `R`, a free software environment for statistical computing and graphics. The [R software](https://www.r-project.org/) is available for UNIX/Linux platforms, Windows and MacOS. To download and install `R`, please visit the [Download R](https://cran.r-project.org/) page and follow the instruction corresponding to your Operating System. The `HMAD` command lines execute from the 'R' console. 
 
 ### RStudio installation
-Download [RStudio Desktop (Open Source Licence)](https://www.rstudio.com/products/rstudio/download/)
+While the 'R' console is sufficient for executing the `HMAD` scripts, you may prefer to use a more friendly environnement such as `RStudio`. You can download a free version of `RStudio Desktop (Open Source Licence)` on the [RStudio download](https://www.rstudio.com/products/rstudio/download/) page.
