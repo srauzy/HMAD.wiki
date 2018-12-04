@@ -7,8 +7,8 @@ The `HMAD` commands are scripts running in the `R` software. You don't really ne
 # Step 1: Initialize directory paths
 
 ### 1.1. Specify the path of the `HMAD` directory
-Once you have started a `R` or `RStudio` console, you need to specify the path of the working directory (the path of the `HMAD` directory you installed on your computer, e.g. "C:/Users/rauzy/Desktop/HMAD" on a Windows system). Type in the `R` console:
-> `HMAD_DIRECTORY <- "C:/Users/rauzy/Desktop/HMAD";`
+Once you have started a `R` or `RStudio` console, you need to specify the path of the working directory (the path of the `HMAD-master` directory you installed on your computer, e.g. "C:/Users/rauzy/Desktop/HMAD-master" on a Windows system). Type in the `R` console:
+> `HMAD_DIRECTORY <- "C:/Users/rauzy/Desktop/HMAD-master";`
 
 > `setwd(HMAD_DIRECTORY);`
 
