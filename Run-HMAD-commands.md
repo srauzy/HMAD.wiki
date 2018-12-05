@@ -54,5 +54,8 @@ Beware that the `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRE
 
 # Step 3: Run `HMAD` commands on the `OpenFace` output
 
-Type in the `R` console:
+### 3.1. Create the Head model and compute the internal landmarks residuals
+
+From the output of the `OpenFace` results, the `HMAD` scripts create the Head model and compute the internal landmarks residuals. Type in the `R` console:
+
 `df <- lpl.R.dev.hmad.createHeadModelAndResiduals(TRACKING_SOFTWARE, PROJECT_NAME);`
