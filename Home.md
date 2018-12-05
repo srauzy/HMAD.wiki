@@ -8,7 +8,9 @@ The `R` scripts of the `HMAD` project are therefore an additional layer which pr
 
 This wiki is organized as follows. The way to install `HMAD` `R` scripts and to proceed to third-party installations (the [R software](https://cran.r-project.org/) and the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)) is described in the [[HMAD installation]] page. How to run `HMAD` script commands from an `R` console is explained page [[Run HMAD commands]]. The description of the resulting HMAD outputs can be found page [[HMAD ouput]].
 
-[[File:OFtrack2.png|20px|link=https://github.com/srauzy/HMAD/tree/master/images/]]
+![](https://github.com/srauzy/HMAD/tree/master/images/OFtrack2.png)
+
+[[File:OFtrack2.png|x|link="https://github.com/srauzy/HMAD/tree/master/images"]]
 
 
 
