@@ -54,7 +54,7 @@ Beware that the `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRE
 
 # Step 3: Run `HMAD` commands on the `OpenFace` output
 
-### 3.1. Create the Head model and compute the internal landmarks residuals
+### 3.1. Create the Head model and compute the internal facial landmarks residuals
 
 From the output of the `OpenFace` results, the `HMAD` scripts create the Head model and compute the internal landmarks residuals. Type in the `R` console:
 
