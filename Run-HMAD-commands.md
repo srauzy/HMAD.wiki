@@ -61,3 +61,7 @@ Beware that the `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRE
 From the output of the `OpenFace` results, the `HMAD` scripts create the Head model and compute the internal landmarks residuals. Type in the `R` console:
 
 `df <- lpl.R.dev.hmad.createHeadModelAndResiduals(TRACKING_SOFTWARE, PROJECT_NAME);`
+
+The script generates output files which are saved in the "projects/PROJECT_NAME/OPENFACE" folder:
+* In the subfolder "tables", the "itdcomplete.txt" file table contains for each video frames the landmarks position, and internal landmarks residuals, and other quantities of interest (see the [HMAD ouput table itdcomplete.txt]() for a complete description of the table).
+* In the subfolder "model", 
