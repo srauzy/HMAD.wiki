@@ -63,7 +63,7 @@ From the output of the `OpenFace` results, the `HMAD` scripts create the Head mo
 `df <- lpl.R.dev.hmad.createHeadModelAndResiduals(TRACKING_SOFTWARE, PROJECT_NAME);`
 
 The script generates output files which are saved in the "projects/PROJECT_NAME/OPENFACE" folder:
-* In the subfolder "tables", the "itdcomplete.txt" file table contains for each video frames the landmarks position, internal landmarks residuals, and other quantities of interest (see [HMAD ouputs: itdcomplete.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-itdcompletetxt) for a complete description of the table).
+* In the subfolder "tables", the `itdcomplete.txt` file table contains for each video frames the landmarks position, internal landmarks residuals, and other quantities of interest (see [HMAD ouputs: itdcomplete.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-itdcompletetxt) for a complete description of the table).
 * In the subfolder "model", 
 
 ### 3.2. Create the Action Units table
@@ -72,4 +72,4 @@ If you are interested by the Action Units detected by `OpenFace`, please run in 
  
 `audf <- lpl.R.dev.hmad.createActionUnitTable(TRACKING_SOFTWARE, PROJECT_NAME);`
 
-This script creates in the "projects/PROJECT_NAME/OPENFACE/tables" folder the "audf.txt" file table which contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [HMAD ouputs: audf.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-audftxt) for a full description of the table).
+This script creates in the "projects/PROJECT_NAME/OPENFACE/tables" folder the `audf.txt` file table which contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [HMAD ouputs: audf.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-audftxt) for a full description of the table).
