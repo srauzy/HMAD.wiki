@@ -22,9 +22,9 @@ During the installation, you will have to download additional model files. This 
 
 `powershell -executionpolicy bypass -File download_models.ps1`
 
-Please wait… It will take some amount of time to request and download the data… 
+Be patient… It can take a while to request and download the data.
 
-The OpenFace executable binaries in the OpenFace folder are ready to run! You can test the installation by launching the command line: 
+The OpenFace executable binaries in the OpenFace folder are ready to run! You can test the installation by launching in the `cmd` console the command line: 
 
 `FeatureExtraction.exe -f "samples/changeLighting.wmv" –verbose`
 
