@@ -3,7 +3,7 @@ The script and source codes of the `HMAD` project are written in `R`. So to some
 
 Download the zipped folder [HMAD-master.zip](https://github.com/srauzy/HMAD/archive/master.zip)
 
-It is hereafter assumed that the unzipped version of the `HMAD-master` folder is installed somewhere on your computer (e.g. "C:/Users/rauzy/Desktop/HMAD-master" on a Windows system). You also need to perform the third-party installations below. 
+It is hereafter assumed that the unzipped version of the `HMAD-master` folder is installed on your computer (e.g. "C:/Users/rauzy/Desktop/HMAD-master" on a Windows system). You also need to perform the third-party installations below. 
     
 # Third-party installations
 
