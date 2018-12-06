@@ -72,4 +72,4 @@ If you are interested by the Action Units detected by `OpenFace`, please run in 
  
 `audf <- lpl.R.dev.hmad.createActionUnitTable(TRACKING_SOFTWARE, PROJECT_NAME);`
 
-This script creates in the "projects/PROJECT_NAME/OPENFACE/tables" folder the "audf.txt" file table which contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [HMAD ouputs: iaudf.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-iaudftxt) for a full description of the table).
+This script creates in the "projects/PROJECT_NAME/OPENFACE/tables" folder the "audf.txt" file table which contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [HMAD ouputs: audf.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-audftxt) for a full description of the table).
