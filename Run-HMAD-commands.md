@@ -56,7 +56,7 @@ If you wish to load the `csv` `OpenFace` output file as a `R data frame`, type i
 
 > `ofodf <- lpl.R.dev.hmad.loadCsvData(TRACKING_SOFTWARE, PROJECT_NAME);`
 
-Beware that the `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRECTORY)` `R` command is currently working on Windows system only! For Unix/Linux and Mac systems, please manage to redirect the output of the `OpenFace` `FeatureExtraction` executable in the "projects/MY_PROJECT/OPENFACE/processed" folder.
+<img src="https://github.com/srauzy/HMAD/blob/master/images/warning.png" alt="OpenFaceVideo" height="30px"/> Beware that the `lpl.R.dev.hmad.createOpenFaceOutput(PROJECT_NAME, OPENFACE_DIRECTORY)` `R` command is currently working on Windows system only! For Unix/Linux and Mac systems, please manage to redirect the output of the `OpenFace` `FeatureExtraction` executable in the "projects/MY_PROJECT/OPENFACE/processed" folder.
 
 # Step 3: Run `HMAD` commands on the `OpenFace` output
 
