@@ -20,7 +20,9 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 <ul>
 <li> <b>label = N</b>: Frames with no signal or with low confidence level of detection for the head (<b>confidence < 0.8</b>)</li>
 <li><b>label = S</b>: Frames with to high or too low scale parameter <b>S</b> (at 3 &sigma;)  </li>
-<li><b>label = P</b> </li>
+<li><b>label = P</b>: Frames far away from the optical camera center (at 3 &sigma;)  </li></li>
+<li><b>label = L</b>: Frames far away from the frontal position (30 degrees away from 0 for the pitch, roll or yaw angles)  </li>
+<li><b>label = Y</b>: Frames which eventually enter the computation of the Head Model </li>
 </ul>
 </ul>
 
