@@ -15,4 +15,13 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 
 * **S**: The scale factor, which measures the depth of the head along the z-axis. The average of scale parameter **S** equals unity on the video duration, **S > 1** means that the head is closer than the average depth. The scale parameter is obtained from the `ofo.csv` column **pose_Tz** following: **S = pose_Tz/meanTz** with **meanTz = mean(pose_Tz)**.
 
+* **label**: The categorial parameter **label** encodes the specific geometry of the head detection conditions along the video:
+<ul>
+<ul>
+<li> <b>label = N</b>: Frames with no signal or with low confidence level of detection for the head (<b>confidence < 0.8</b>)</li>
+<li><b>label = S</b>: Frames with to high or too low scale parameter <b>S</b> (at 3 &sigma;)  </li>
+<li><b>label = P</b> </li>
+</ul>
+</ul>
+
 ### The table `audf.txt`
