@@ -26,4 +26,6 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 </ul>
 </ul>
 
+* **rP01x** to **rP68x** and **rP01y** to **rP68y**: The residuals of the 68 `OpenFace` facial landmarks projected along the x-axis and the y-axis of the x-y frontal plane dynamically moving with the face. They are obtained from the `ofo.csv` columns **X_0** to **X_67** and **Y_0** to **Y_67**, for a given landmark index **i**, by the formula: **uobs = X_(i-1) - pose_Tx** and **vobs = -Y_(i-1) + pose_Ty**, **Xobs = (cxx - cxz&times;czx/czz)&times;uobs + (cxy - cxz&times;czy/czz)&times;vobs** and **Yobs = (cyx - cyz&times;czx/czz)&times;uobs + (cyy - cyz&times;czy/czz)&times;vobs** where **cxx**, **cxy**, **cxz**, **cyx**, **cyy**, **cyz**, **czx**, **czy** and **czz** are the 9 coefficients of **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz**, and **rPix = Xobs - hmXi + cxz/czz&times;hmZi**, **rPiy = Yobs - hmYi + cyz/czz&times;hmZi** with **hmXi**, **hmYi** and **hmZi** the 3D coordinates of the landmark **i** given by the Head Model. Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
+
 ### The table `audf.txt`
