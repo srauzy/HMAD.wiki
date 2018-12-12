@@ -51,6 +51,9 @@ the facial landmark residuals in world coordinates:
 and at last applying a linear regression with a null slope on each **rPix**, **rPiy** and **rPiz** to obtain the 3D coordinates of the landmarks in the Head Rest Frame and the standard error associated with each estimate. You will find these estimates in  `dhmt.txt` file table.
 <br> Note that the estimate of landmark positions have been obtained on a filtered subset of the video frames fulfilling the **label = "Y"** criterion (see [previous section](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-table-itdcompletetxt)).
 
+<img src="https://github.com/srauzy/HMAD/blob/master/images/landmarks.png" alt="OpenFaceLandmark"/> 
+
+<br> **Figure**: Example of the X-Y projection of the Head Model and the related landmark indexes 
 
 ### The internal facial resisuals dispersion table `rrsdt.txt`
 
