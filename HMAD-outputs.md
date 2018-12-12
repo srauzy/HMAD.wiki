@@ -39,7 +39,7 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 
 ### The table `audf.txt`
 
-The `audf.txt` file table contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [HMAD ouputs: audf.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-audftxt) for a complete description of these quantities). The first column **time** is the video frame timestamp in seconds.
+The `audf.txt` file table contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [OpenFace ouput: cvs file](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format#csv-file) for a complete description of these quantities). The first column **time** is the video frame timestamp in seconds.
 
 ## Folder "OPENFACE/model"
 
