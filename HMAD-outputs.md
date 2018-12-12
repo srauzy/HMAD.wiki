@@ -35,6 +35,23 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 <br> where **cxx**, **cxy**, **cxz**, **cyx**, **cyy**, **cyz**, **czx**, **czy** and **czz** are the 9 coefficients of **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz**, and:
 <br> **rPix = Xobs - hmXi + cxz/czz&times;hmZi**
 <br> **rPiy = Yobs - hmYi + cyz/czz&times;hmZi** 
-<br> with **hmXi**, **hmYi** and **hmZi** the 3D coordinates of the landmark **i** given by the Head Model. Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
+<br> with **hmXi**, **hmYi** and **hmZi** the 3D coordinates in the Head Rest Frame of the landmark **i** given by the Head Model (see next section, [the Head Model table](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-head-model-table-dhmttxt)). Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
 
 ### The table `audf.txt`
+
+## Folder "OPENFACE/model"
+
+### The Head Model table `dhmt.txt`
+
+The Head Model `dhmt.txt` table gives the 3-Dimensional positions of the facial landmarks in millimeters. They are obtained from the `csv` `OpenFace` output file (hereafter `ofo.csv`, see the [OpenFace ouput description](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format)) by first computing 
+the facial landmark residuals in world coordinates:
+<br> **wPix = X_(i-1) - pose_Tx**, **wPiy = Y_(i-1) - pose_Ty** and  **wPiz = Z_(i-1) - pose_Tz**
+<br> Applying them in a second step the correction **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz** in order to work in the Head Rest Frame:
+<br> **(rPix, rPiy, rPiz) = R<sup>-1</sup>(wPix, wPiy, wPiz)**
+and at last applying a linear regression with a null slope on each **rPix**, **rPiy** and **rPiz** to obtain the 3D coordinates of the landmarks in the Head Rest Frame and the standard error associated with each estimate. You will find these estimates in  `dhmt.txt` file table.
+<br> Note that the estimate of landmark positions have been obtained on a filtered subset of the video frames fulfilling the **label = "Y"** criterion (see [previous section](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-table-itdcompletetxt)).
+
+
+### The internal facial resisuals dispersion table `rrsdt.txt`
+
+For each landmarks, the `rrsdt.txt` file table contains the standard dispersion in millimeters of the projected residuals. They account for errors in the estimates (noise, bad evalutation of pose angles along time, ...) as well as the true dispersion created by the internal facial movements (movements of the lips, eyebrows, etc).
