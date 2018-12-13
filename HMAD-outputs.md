@@ -47,7 +47,7 @@ The `audf.txt` file table contains for each video frames the 17 AU intensity mea
 
 The Head Model `dhmt.txt` table gives the 3-Dimensional positions of the facial landmarks in millimeters. They are obtained from the `csv` `OpenFace` output file (hereafter `ofo.csv`, see the [OpenFace ouput description](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format)) by first computing 
 the facial landmark residuals in world coordinates:
-<br> **wPix = X_(i-1) - pose_Tx**, **wPiy = Y_(i-1) - pose_Ty** and  **wPiz = Z_(i-1) - pose_Tz**
+<br> **wPix = X_(i-1) - pose_Tx**, **wPiy = -Y_(i-1) + pose_Ty** and  **wPiz = -Z_(i-1) + pose_Tz**
 <br> Applying them in a second step the correction **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz** in order to work in the Head Rest Frame:
 <br> **(rPix, rPiy, rPiz) = R<sup>-1</sup>(wPix, wPiy, wPiz)**
 and at last applying a linear regression with a null slope on each **rPix**, **rPiy** and **rPiz** to obtain the 3D coordinates of the landmarks in the Head Rest Frame and the standard error associated with each estimate. You will find these estimates in  `dhmt.txt` file table.
