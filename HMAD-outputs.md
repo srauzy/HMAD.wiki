@@ -35,11 +35,11 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 <br> where **cxx**, **cxy**, **cxz**, **cyx**, **cyy**, **cyz**, **czx**, **czy** and **czz** are the 9 coefficients of **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz**, and:
 <br> **rPix = Xobs - hmXi + cxz/czz&times;hmZi**
 <br> **rPiy = Yobs - hmYi + cyz/czz&times;hmZi** 
-<br> with **hmXi**, **hmYi** and **hmZi** the 3D coordinates in the Head Rest Frame of the landmark **i** given by the Head Model (see next section, [the Head Model table](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-head-model-table-dhmttxt)). Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
+<br> with **hmXi**, **hmYi** and **hmZi** the 3D coordinates in the Head Rest Frame of the landmark **i** given by the Head Model (see next section, the [Head Model table](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-head-model-table-dhmttxt)). Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
 
 ### The table `audf.txt`
 
-The `audf.txt` file table contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [OpenFace ouput: cvs file](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format#csv-file) for a complete description of these quantities). The first column **time** is the video frame timestamp in seconds.
+The `audf.txt` file table contains for each video frames the 17 AU intensity measurements and 18 detection measurements proposed by `OpenFace` (see [OpenFace ouput description](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format#csv-file) for a complete description of these quantities). The first column **time** is the video frame timestamp in seconds.
 
 ## Folder "OPENFACE/model"
 
