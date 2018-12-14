@@ -60,3 +60,9 @@ and at last applying a linear regression with a null slope on each **rPix**, **r
 ### The internal facial resisuals dispersion table `rrsdt.txt`
 
 For each landmarks, the `rrsdt.txt` file table contains the standard dispersion in millimeters of the projected residuals. They account for errors in the estimates (noise, bad evalutation of pose angles along time, ...) as well as the true dispersion created by the internal facial movements (movements of the lips, eyebrows, etc).
+
+## Folder "OPENFACE/result"
+
+### The HTML file `description.html`
+
+The HTML file `description.html` can be opened with your browser and summarize the main characteristics of the video treated: paths and filenames of the outputs, number of video frames, duration... It will also summarize the quality and geometry of the video (see the description of the column **label** above), the head dimension in millimeters, the standard deviation of the internal facial residuals movements, ... 
