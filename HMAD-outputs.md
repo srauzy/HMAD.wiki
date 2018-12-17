@@ -9,7 +9,7 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 * **confidence**: The confidence level (from 0 to 1) for landmarks detection (see the [OpenFace ouput description](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format)). That is a clone of the `ofo.csv` **confidence** column.
 * **pitch**, **yaw** and **roll**: The pitch, yaw and roll angle in degrees characterizing the head pose. They are obtained from the `ofo.csv` columns **pose_Rx**, **pose_Ry** and **pose_Rz** by the formula: **pitch = - pose_Rx/alpha**; **yaw = pose_Ry/alpha** and **roll = pose_Rz/alpha** with **alpha=2&times;pi/360**.
 
-* **MOx** and **MOy**: The mean location of the head in pixels along the x-axis and the y-axis. They are obtained from the `ofo.csv` columns **pose_Tx**, **pose_Ty** and **pose_Tz** by the formula: **MOx = fx&times;pose_Tx/pose_Tz + cx** and **MOy = fy&times;pose_Ty/pose_Tz + cy** with **(fx, fy)** the focal length parameters and **(cx, cy)** the optical center parameters of the camera.
+* **MOx** and **MOy**: The mean location of the head in pixels along the x-axis and the y-axis. They are obtained from the `ofo.csv` columns **pose_Tx**, **pose_Ty** and **pose_Tz** by the formula: **MOx = fx&times;pose_Tx/pose_Tz + cx** and **MOy = fy&times;pose_Ty/pose_Tz + cy** with **(fx, fy)** the focal length parameters and **(cx, cy)** the optical center parameters of the camera which are given in the [camera_floc.txt](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-file-camera_floctxt) table.
 
 * **vM01x** to **vM68x** and **vM01y** to **vM68y**: The location (in pixels) of the 68 `OpenFace` facial landmarks along the x-axis and the y-axis with respect to the mean head location **MOx** and **MOy**. They are obtained from the `ofo.csv` columns **x_0** to **x_67** and **y_0** to **y_67**, for a given landmark index **i**, by the formula: **vMix = x_(i-1) - MOx** and **vMix = y_(i-1) - MOy** (e.g. **vM17x = x_16 - MOx**). Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
 
@@ -36,6 +36,14 @@ The `itdcomplete.txt` table is created from the `csv` `OpenFace` output file (he
 <br> **rPix = Xobs - hmXi + cxz/czz&times;hmZi**
 <br> **rPiy = Yobs - hmYi + cyz/czz&times;hmZi** 
 <br> with **hmXi**, **hmYi** and **hmZi** the 3D coordinates in the Head Rest Frame of the landmark **i** given by the Head Model (see next section, the [Head Model table](https://github.com/srauzy/HMAD/wiki/HMAD-outputs#the-head-model-table-dhmttxt)). Note that the indexes start from 1 and so are shifted if compared with the ones of the `ofo.csv` columns.
+
+* The **error amplitude eaX and eaY**: The error amplitude on the **X** and **Y** axis in the Head Rest Frame due to the projection effect (normalized to **eaX = eaY = 1** for a frontal pose).
+
+* The **global dispersion estimate gde**: For each frame, the global average dispersion of the residuals over X and Y axis.
+
+### The file `camera_floc.txt`
+
+The `camera_floc.txt` table contains computed values for the focal length of the camera (in pixels on the x-axis **fx** and the y-axis **fy**), the position in pixels of the camera optical center on the x-axis **cx** and the y-axis **cy** and the mean distance in millimeters between the camera and the head **mZ** (along the z-axis).
 
 ### The table `audf.txt`
 
