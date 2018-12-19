@@ -13,7 +13,7 @@ This wiki is organized as follows. The way to install `HMAD` `R` scripts and to 
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_bpryL.jpg" alt="boxplotResiduals" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="130px"/>
 
-## Citation
+### Citations
 
 If you make use of any part of the `HMAD` project source codes or results, please report the present url, i.e.  https://github.com/srauzy/HMAD/wiki, and cite the following reference:
 
