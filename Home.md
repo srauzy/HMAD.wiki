@@ -1,6 +1,7 @@
 ## `HMAD` project: Automatic Detection of Head Movements and Internal Facial Movements
 
 **Author:** Stéphane Rauzy, Laboratoire Parole et Language, CNRS & AMU, Aix-en-Provence, France
+<br> **Scientific contributors:** Aurélie Goujon (LPL, AMU), Stéphane Rauzy (LPL, CNRS & AMU)
 
 The main objective of the `HMAD` project is to provide `R` scripts allowing to detect automatically head and facial movements from a video record. 
 
@@ -10,8 +11,26 @@ The `R` scripts of the `HMAD` project are therefore an additional layer which pr
 
 This wiki is organized as follows. The way to install `HMAD` `R` scripts and to proceed to third-party installations (the [R software](https://cran.r-project.org/) and the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)) is described in the [[HMAD installation]] page. How to run `HMAD` script commands from an `R` console is explained page [[Run HMAD commands]]. The description of the resulting HMAD outputs can be found page [[HMAD outputs]].
 
-<img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="150px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="150px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="150px"/>
+<img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="150px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="150px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_bpryL.jpg" alt="boxplotResiduals" height="150px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="150px"/>
 
+## Citation
+
+If you make use of any part of the `HMAD` project source codes or results, please report the present url (https://github.com/srauzy/HMAD/wiki) and cite the following reference:
+
+Stéphane Rauzy and Aurélie Goujon, 2018, _Automatic annotation of facial actions from a video record: The case of eyebrows raising and frowning_, proceedings of the Workshop on Affects, Compagnons Artificiels et Interactions, WACAI 2018, Porquerolles, France. ([paper hal-01769684](https://hal.archives-ouvertes.fr/hal-01769684))
+
+For the (`OpenFace` toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki), please cite:
+
+Tadas Baltrušaitis, Amir Zadeh, Yao Chong Lim, and Louis-Philippe Morency, 2018, _OpenFace 2.0: Facial Behavior Analysis Toolkit_, proceedings of the IEEE International Conference on Automatic Face and Gesture Recognition, 2018. ([OpenFace citation page](https://github.com/TadasBaltrusaitis/OpenFace/wiki#citation))
+
+And  for the [R software](https://www.r-project.org/):
+
+title = {R: A Language and Environment for Statistical Computing},
+    author = {{}},
+    organization = {R Foundation for Statistical Computing},
+    address = {Vienna, Austria},
+    year = {2018},
+    url = {https://www.R-project.org/},
 
 
 
