@@ -15,7 +15,7 @@ This wiki is organized as follows. The way to install `HMAD` `R` scripts and to 
 
 ### Citations
 
-If you make use of any part of the `HMAD` project source codes or results, please report the present url, i.e.  https://github.com/srauzy/HMAD/wiki, and cite the following reference:
+If you make use of any part of the `HMAD` project source codes or results, please report the present url, i.e.  https://github.com/srauzy/HMAD, and cite the following reference:
 
 Stéphane Rauzy and Aurélie Goujon, 2018, _Automatic annotation of facial actions from a video record: The case of eyebrows raising and frowning_, proceedings of the Workshop on Affects, Compagnons Artificiels et Interactions, WACAI 2018, Porquerolles, France. ([paper hal-01769684](https://hal.archives-ouvertes.fr/hal-01769684))
 
