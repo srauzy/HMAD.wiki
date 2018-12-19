@@ -15,23 +15,17 @@ This wiki is organized as follows. The way to install `HMAD` `R` scripts and to 
 
 ## Citation
 
-If you make use of any part of the `HMAD` project source codes or results, please report the present url (https://github.com/srauzy/HMAD/wiki) and cite the following reference:
+If you make use of any part of the `HMAD` project source codes or results, please report the present url, i.e.  https://github.com/srauzy/HMAD/wiki, and cite the following reference:
 
 Stéphane Rauzy and Aurélie Goujon, 2018, _Automatic annotation of facial actions from a video record: The case of eyebrows raising and frowning_, proceedings of the Workshop on Affects, Compagnons Artificiels et Interactions, WACAI 2018, Porquerolles, France. ([paper hal-01769684](https://hal.archives-ouvertes.fr/hal-01769684))
 
-For the (`OpenFace` toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki), please cite:
+For the [`OpenFace` toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki), please cite:
 
 Tadas Baltrušaitis, Amir Zadeh, Yao Chong Lim, and Louis-Philippe Morency, 2018, _OpenFace 2.0: Facial Behavior Analysis Toolkit_, proceedings of the IEEE International Conference on Automatic Face and Gesture Recognition, 2018. ([OpenFace citation page](https://github.com/TadasBaltrusaitis/OpenFace/wiki#citation))
 
-And  for the [R software](https://www.r-project.org/):
+And  for the [`R` software](https://www.r-project.org/):
 
-title = {R: A Language and Environment for Statistical Computing},
-    author = {{}},
-    organization = {R Foundation for Statistical Computing},
-    address = {Vienna, Austria},
-    year = {2018},
-    url = {https://www.R-project.org/},
-
+R Core Team, 2018, _R: A Language and Environment for Statistical Computing_, R Foundation for Statistical Computing, Vienna, Austria, 2018.
 
 
 
