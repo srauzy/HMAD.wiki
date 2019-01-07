@@ -68,7 +68,7 @@ From the output of the `OpenFace` results, the `HMAD` scripts create the Head mo
 
 The script generates output files which are saved in the "projects/PROJECT_NAME/OPENFACE" folder:
 * In the subfolder "tables", the `itdcomplete.txt` file table contains for each video frames the landmarks position, internal landmarks residuals, and other quantities of interest (see [HMAD ouputs: itdcomplete.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-itdcompletetxt) for a full description of the table).
-* In the subfolder "model", 
+* Various tables including Head Model, camera parameters, ... are also created and saved during the process (see [HMAD ouputs](https://github.com/srauzy/HMAD/wiki/HMAD-output) page for details).  
 
 ### 3.2. Create the Action Units table
 
