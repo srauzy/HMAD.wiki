@@ -42,4 +42,6 @@ And afterward the command:
 
 > lpl.R.dev.ebmad.createElanEAFFile(type, TRACKING_SOFTWARE, PROJECT_NAME, MEDIA_FILE_NAME, EAF_ANNOTATION_FILE_NAME, VIDEO_MIME_TYPE);
 
-It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/result" which allow to visualize and edit the `HMAD` automatic annotations through the `ELAN` software. 
+It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/result" which allow to visualize and edit the `HMAD` automatic annotations through the `ELAN` software as illustrated by the example below. 
+
+<img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="330px"/> 
