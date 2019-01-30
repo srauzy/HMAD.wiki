@@ -1,18 +1,31 @@
-The `EBMAD` acronym stands for EyeBrows Movements Automatic Detection. The `EBMAD`  `R` scripts provided herein are thus specialized for eyebrows movements detection task. We explain how to run `EBMAD` scripts in `R` and the outputs they produce. It assumed that you have already created a project corresponding to your video file and that you have performed the three steps presented page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands-in-R). 
+The `EBMAD` acronym stands for EyeBrows Movements Automatic Detection. The `EBMAD`  `R` scripts provided herein are thus specialized for eyebrows movements detection task. Two actions are considered: Eyebrows raising and eyebrows frowning. 
 
-A step by step description of the `EBMAD` commands is presented below. You will also find them in the `R` script file `EBMADcommands.R` located in your `HMAD-master` directory.
+We explain how to run `EBMAD` scripts in `R` and the outputs they produce. It assumed that you have already created a project corresponding to your video file and that you have performed the three steps presented page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands). 
 
-# Step 1: Initialize directory paths
+A step by step description of the `EBMAD` commands is presented below. You will also find them in the `R` script file `HMADcommands.R` located in your `HMAD-master` directory.
 
-### 1.1. Specify the path of the `HMAD` directory
-Once you have started a `R` or `RStudio` console, you need to specify the path of the working directory (the path of the `HMAD-master` directory you installed on your computer, e.g. "C:/Users/rauzy/Desktop/HMAD-master" on a Windows system). Type in the `R` console:
-> `HMAD_DIRECTORY <- "C:/Users/rauzy/Desktop/HMAD-master";`
+# Step 1: Compute automatic annotations of the eyebrow raising and frowning time intervals
 
-> `setwd(HMAD_DIRECTORY);`
 
-Note that the file separator symbol in `R` writes `/` whatever the system (Windows, Unix/Linux or Apple).
+It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environnement, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)) by typing: 
 
-### 1.2. Load `R` sources and packages for the `HMAD` project
+> df <- lpl.R.dev.hmad.createHeadModelAndResiduals(TRACKING_SOFTWARE, PROJECT_NAME);
+
+In order to annotate the video with eyebrows movements annotations, type in the `R` console:
+
+> ebmdf <- lpl.R.dev.ebmad.computeEBMAD(TRACKING_SOFTWARE, PROJECT_NAME, df);
+
+This command generates output files in the "projects/PROJECT_NAME/OPENFACE" folder:
+* In the subfolder "EBMAD/tables", the files `ebfmad.txt`, `ebrmad.txt` and `ebmad.txt` which contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated from class **A** to **E** (column **class**) encoding the confidence in predicting the presence of an eyebrows movement. Class **A** stands for high probability of presence, decreasing to **E** for more uncertain prediction. Class **N** is associated with time area where the probability to observe an eyebrows movement is low and class **X** traces time areas where the vido signal is not good enough for achieving any detection. When a prediction is done (classes **A** to **E** annotations), the type of eyebrows movement is also given (label **Raise** or **Frown** in the **ebmotion** column).
+
+
+
+
+file table contains for each video frames the landmarks position, internal landmarks residuals, and other quantities of interest (see [HMAD ouputs: itdcomplete.txt](https://github.com/srauzy/HMAD/wiki/HMAD-output#the-table-itdcompletetxt) for a full description of the table).
+* Various tables including Head Model, camera parameters, ... are also created and saved during the process (see [HMAD ouputs](https://github.com/srauzy/HMAD/wiki/HMAD-output) page for details).  
+
+
+### 1.1. Load `R` sources and packages for the `HMAD` project
 Load the sources and `R` packages of the project by typing in the `R` console:
 > `source("sourceR/loadSourcesAndPackages.R");`
 
