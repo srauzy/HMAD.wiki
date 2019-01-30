@@ -44,4 +44,4 @@ And afterward the command:
 
 It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/result" which allow to visualize and edit the `HMAD` automatic annotations through the `ELAN` software as illustrated by the example below. 
 
-<img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="330px"/> 
+<img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan.jpg" alt="OpenFaceVideo" height="330px"/> 
