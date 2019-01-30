@@ -9,7 +9,13 @@ The `HMAD` project makes use of existing solutions such the [OpenFace toolkit](h
 
 The `R` scripts of the `HMAD` project are therefore an additional layer which propose automatic tools for specific head or facial movements detection task (e.g. eyebrows raising and frowning actions, ...).
 
-This wiki is organized as follows. The way to install `HMAD` `R` scripts and to proceed to third-party installations (the [R software](https://cran.r-project.org/) and the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)) is described in the [[HMAD installation]] page. How to run `HMAD` script commands from an `R` console is explained page [[Run HMAD commands]]. The description of the resulting HMAD outputs can be found page [[HMAD outputs]].
+This wiki is organized as follows: 
+
+* The way to install `HMAD` `R` scripts and to proceed to third-party installations (the [R software](https://cran.r-project.org/) and the [OpenFace toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki)) is described in the [[HMAD installation]] page. 
+
+* How to run `HMAD` script commands from an `R` console is explained page [[Run HMAD commands]] and the description of the resulting HMAD outputs can be found page [[HMAD outputs]].
+
+* How to run `EBMAD` scripts, which perform an automatic annotation of eyebrows movements (raise and frown) and create for example `eaf` output file format editable with the `ELAN` software, is presented page [[Run EBMAD commands]].
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_bpryL.jpg" alt="boxplotResiduals" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="130px"/>
 
