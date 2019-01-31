@@ -1,14 +1,16 @@
 The `EBMAD` acronym stands for EyeBrows Movements Automatic Detection. The `EBMAD`  `R` scripts provided herein are thus specialized for eyebrows movements detection task. Two actions are considered: Eyebrows raising and eyebrows frowning. 
 
-We explain how to run `EBMAD` scripts in `R` and the outputs they produce. It assumed that you have already created a project corresponding to your video file and that you have performed the three steps presented page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands). 
+We explain how to run `EBMAD` `R` scripts and the outputs they produce. It is assumed that you have already created a project corresponding to your video file and that you have performed the three steps described page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands). 
 
 The `EBMAD` commands are presented below. You will also find them in the `R` script file `HMADcommands.R` located in your `HMAD-master` directory.
 
 # Automatic annotations of the eyebrows movements
 
-It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environment, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)). IN particular, the data frame `df` exists because you already typed: 
+It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environment, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)). In particular, the data frame `df` exists because you already typed: 
 
 > df <- lpl.R.dev.hmad.createHeadModelAndResiduals(TRACKING_SOFTWARE, PROJECT_NAME);
+
+If you have done all the job in a previous `R` session, that is also the command to type for loading the data in the the data frame `df`. In that case you will have to define the variables `HMAD_DIRECTORY`, `TRACKING_SOFTWARE` and `PROJECT_NAME` as explained page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands).
 
 ### Compute the automatic annotations and create output tables
 
@@ -28,7 +30,7 @@ This command generates output files in the "projects/PROJECT_NAME/OPENFACE" fold
 
 ### Create an `ELAN` `eaf` format ouput
 
-To create the ELAN` `eaf` annotations file, first define the following parameters and file names by typing:
+To create the `ELAN` `eaf` annotations file, first define the following parameters and file names by typing:
 
 > MEDIA_FILE_NAME <- lpl.R.dev.ebmad.lpl.R.dev.ebmad.getVideoFileName(PROJECT_NAME);
 
@@ -42,6 +44,6 @@ And type afterwards the command:
 
 > lpl.R.dev.ebmad.createElanEAFFile(type, TRACKING_SOFTWARE, PROJECT_NAME, MEDIA_FILE_NAME, EAF_ANNOTATION_FILE_NAME, VIDEO_MIME_TYPE);
 
-It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/result" which allow to visualize and edit the `HMAD` automatic annotations through the `ELAN` software (as illustrated by the example below). 
+It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/result" which allows to visualize and edit the `HMAD` automatic annotations through the `ELAN` software (as illustrated by the example below). 
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan.jpg" alt="OpenFaceVideo" height="430px"/> 
