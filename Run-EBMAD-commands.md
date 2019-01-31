@@ -32,7 +32,7 @@ This command generates output files in the "projects/PROJECT_NAME/OPENFACE" fold
 
 To create the `ELAN` `eaf` annotations file, first define the following parameters and file names by typing:
 
-> MEDIA_FILE_NAME <- lpl.R.dev.ebmad.lpl.R.dev.ebmad.getVideoFileName(PROJECT_NAME);
+> MEDIA_FILE_NAME <- lpl.R.dev.ebmad.getVideoFileName(PROJECT_NAME);
 
 > VIDEO_MIME_TYPE <- lpl.R.dev.ebmad.getElanMimeType(PROJECT_NAME);
 
