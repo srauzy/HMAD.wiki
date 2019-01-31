@@ -59,7 +59,7 @@ the facial landmark residuals in world coordinates:
 <br> Applying them in a second step the correction **R<sup>-1</sup>**, the inverse of the rotation matrix **R = Rx&times;Ry&times;Rz** in order to work in the Head Rest Frame:
 <br> **(rPix, rPiy, rPiz) = R<sup>-1</sup>(wPix, wPiy, wPiz)**
 and at last applying a linear regression with a null slope on each **rPix**, **rPiy** and **rPiz** to obtain the 3D coordinates of the landmarks in the Head Rest Frame and the standard error associated with each estimate. You will find these estimates in  `dhmt.txt` file table.
-<br> Note that the estimate of landmark positions have been obtained on a filtered subset of the video frames fulfilling the **label = "Y"** criterion (see [previous section](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/_edit#the-table-itdcompletetxt)).
+<br> Note that the estimate of landmark positions have been obtained on a filtered subset of the video frames fulfilling the **label = "Y"** criterion (see [previous section](https://github.com/srauzy/HMAD/wiki/HMAD-outputs/#the-table-itdcompletetxt)).
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/landmarks.png" alt="OpenFaceLandmark"/> 
 
