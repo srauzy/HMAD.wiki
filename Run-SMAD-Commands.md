@@ -2,7 +2,7 @@ The `SMAD` acronym stands for Smile Movements Automatic Detection. The `SMAD`  `
 
 We explain how to run `SMAD` `R` scripts and the outputs they produce. It is assumed that you have already created a project corresponding to your video file and that you have performed the three steps described page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands). 
 
-The `SMAD` commands are presented below. You will also find them in the `R` script file `HMADcommands.R` or `SMADcommands.R` located in your `HMAD-master` directory.
+The `SMAD` commands are presented below. You will also find them in the `R` script file `HMADcommands.R` located in your `HMAD-master` directory.
 
 # Automatic annotations of the smile activity
 
