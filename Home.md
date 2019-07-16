@@ -1,7 +1,7 @@
 ## `HMAD` project: Automatic Detection of Head Movements and Internal Facial Movements
 
 **Author:** Stéphane Rauzy, Aix Marseille University & CNRS, Laboratoire Parole et Language, Aix-en-Provence, France
-<br> **Scientific contributors:** Aurélie Goujon (LPL, AMU), Stéphane Rauzy (LPL, CNRS & AMU)
+<br> **Scientific contributors:** Mary Amoyal (LPL, AMU), Aurélie Goujon (LPL, AMU), Stéphane Rauzy (LPL, CNRS & AMU)
 
 The main objective of the `HMAD` project is to provide `R` scripts allowing to detect automatically head and facial movements from a video record. 
 
@@ -16,6 +16,8 @@ This wiki is organized as follows:
 * How to run `HMAD` script commands from an `R` console is explained page [[Run HMAD commands]] and the description of the resulting HMAD outputs can be found page [[HMAD outputs]].
 
 * How to run `EBMAD` scripts, which perform an automatic annotation of eyebrows movements (raise and frown) and create for example `eaf` output file format editable with the `ELAN` software, is presented page [[Run EBMAD commands]].
+
+* How to run `SMAD` scripts, which perform an automatic annotation of smiles activity following the SIS system (Smiling Intensity Scale, Gironzetti et al. (2016)). The SIS system proposes 5 levels of annotation, from no-smiling facial expression (level S0) to laughing smile (S4). The `SMAD` scripts allow also to create  `eaf` output file format editable with the `ELAN` software. `SMAD` scripts are presented page [[Run SMAD commands]].
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_bpryL.jpg" alt="boxplotResiduals" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="130px"/>
 
