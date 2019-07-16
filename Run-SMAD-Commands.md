@@ -14,7 +14,7 @@ It is assumed that you have started a `R` or `RStudio` console, that you have al
 
 If you have done all the job in a previous `R` session, that is also the command to type for loading the data in the the two data frames `df` and `audf`. In that case you will have to define the variables `HMAD_DIRECTORY`, `TRACKING_SOFTWARE` and `PROJECT_NAME` as explained page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands).
 
-### Compute the automatic annotations and create output tables
+### Compute the automatic smile annotations and create output tables
 
 In order to annotate the video with SIS automatic annotations, type in the `R` console:
 
@@ -22,7 +22,7 @@ In order to annotate the video with SIS automatic annotations, type in the `R` c
 
 This command generates an output file in the "projects/PROJECT_NAME/OPENFACE" folder:
 
-* In the subfolder "smile14/tables", the file `smad.txt` which contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated from class **S0** to **S1** (column **smile14**) encoding the level of smile on the SIS scale. Class **X** traces time areas where the video signal is not good enough for achieving any detection.
+* In the subfolder "smile14/tables", the file `smad.txt` which contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated from class **S0** to **S4** (column **smile14**) encoding the level of smile on the SIS scale. Class **X** traces time areas where the video signal is not good enough for achieving any detection.
 
 ### Create an `ELAN` `eaf` format ouput
 
@@ -40,4 +40,4 @@ And type afterwards the command:
 
 It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/smile14/result" which allows to visualize and edit the `SMAD` automatic annotations through the `ELAN` software (as illustrated by the example below). 
 
-<img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan.jpg" alt="OpenFaceVideo" height="430px"/> 
+<img src="https://github.com/srauzy/HMAD/blob/master/images/ElanS14ex1.png" alt="ElanSMADExample" height="430px"/> 
