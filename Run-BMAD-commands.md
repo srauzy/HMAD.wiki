@@ -38,6 +38,4 @@ And type afterwards the command:
 
 > lpl.R.dev.bmad.createElanEAFFile(TRACKING_SOFTWARE, PROJECT_NAME, MEDIA_FILE_NAME, EAF_ANNOTATION_FILE_NAME, VIDEO_MIME_TYPE, "bmad.txt");
 
-It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/blink/result" which allows to visualize and edit the `BMAD` automatic annotations through the `ELAN` software (as illustrated by the example below). 
-
-<img src="https://github.com/srauzy/HMAD/blob/master/images/ElanS14ex1.png" alt="ElanSMADExample" height="430px"/> 
+It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/blink/result" which allows to visualize and edit the `BMAD` automatic annotations through the `ELAN` software. 
