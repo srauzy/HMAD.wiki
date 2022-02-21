@@ -18,11 +18,11 @@ If you have done all the job in a previous `R` session, that is also the command
 
 In order to annotate the video with blinks annotations, type in the `R` console:
 
-> bmad <- lpl.R.dev.bmad.computeBMAD(TRACKING_SOFTWARE, PROJECT_NAME, audf, 1);
+> bmad <- lpl.R.dev.bmad.computeBMAD(TRACKING_SOFTWARE, PROJECT_NAME, df, audf);
 
 This command generates an output file in the "projects/PROJECT_NAME/OPENFACE" folder:
 
-* In the subfolder "blink/tables", the file `bmad.txt` which contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated the eye blink intervals.
+* In the subfolder "blink/tables", the file `bmad.txt` contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated with the eye blink intervals. There is two labels for the **blink** column, **B** for the regular eye blinks, **P** if the pitch angle of the head is too negative (**pitch < - 25^o**) and it is likely that OpenFace detects a false positive blink.
 
 ### Create an `ELAN` `eaf` format ouput
 
@@ -32,10 +32,8 @@ To create the `ELAN` `eaf` annotations file, first define the following paramete
 
 > VIDEO_MIME_TYPE <- lpl.R.dev.ebmad.getElanMimeTypeWithRegex(PROJECT_NAME, "mp4");
 
-> EAF_ANNOTATION_FILE_NAME <- "bmad.eaf";
-
 And type afterwards the command:
 
-> lpl.R.dev.bmad.createElanEAFFile(TRACKING_SOFTWARE, PROJECT_NAME, MEDIA_FILE_NAME, EAF_ANNOTATION_FILE_NAME, VIDEO_MIME_TYPE, "bmad.txt");
+> lpl.R.dev.bmad.createElanEAFFile(TRACKING_SOFTWARE, PROJECT_NAME, MEDIA_FILE_NAME, VIDEO_MIME_TYPE);
 
-It will create an `eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/blink/result" which allows to visualize and edit the `BMAD` automatic annotations through the `ELAN` software. 
+It will create the `bmad.eaf` file in the directory "projects/PROJECT_NAME/OPENFACE/blink/result" which allows to visualize and edit the `BMAD` automatic annotations through the `ELAN` software. 
