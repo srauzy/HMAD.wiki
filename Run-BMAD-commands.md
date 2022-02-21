@@ -22,7 +22,7 @@ In order to annotate the video with blinks annotations, type in the `R` console:
 
 This command generates an output file in the "projects/PROJECT_NAME/OPENFACE" folder:
 
-* In the subfolder "blink/tables", the file `bmad.txt` contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated with the eye blink intervals. There is two labels for the **blink** column, **B** for the regular eye blinks, **P** if the pitch angle of the head is too negative (**pitch < - 25^o**) and it is likely that OpenFace detects a false positive blink.
+* In the subfolder "blink/tables", the file `bmad.txt` contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated with the eye blink intervals. There is two labels for the **blink** column, **B** for the regular eye blinks, **P** if the pitch angle of the head is too negative (`pitch < - 25 degrees`) and that it is likely that OpenFace detects a false positive blink.
 
 ### Create an `ELAN` `eaf` format ouput
 
