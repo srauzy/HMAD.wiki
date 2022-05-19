@@ -18,7 +18,7 @@ Please follow the instructions given by Tadas Baltrušaitis on the [OpenFace Win
 
 We checked the installation procedure for the 32-bits binaries on Windows 10; everything worked fine for us.
 
-During the installation, you will have to download additional model files. This can be done by executing the `download_models.ps1` PowerShell script, see the [OpenFace Model download](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Model-download) page. For user not familiar to Windows commands line, the download procedure requires to open a `cmd.exe` console, to move to the OpenFace folder you unzipped  (make use of the change directory command `cd` for example), and to execute the command line:
+During the installation, you will have to execute an additional operation. This can be done by executing the `download_models.ps1` PowerShell script, see the [OpenFace Model download](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Model-download) page. For user not familiar to Windows commands line, the download procedure requires to open a `cmd.exe` console, to move to the OpenFace folder you unzipped  (make use of the change directory command `cd` for example), and to execute the command line:
 
 `powershell -executionpolicy bypass -File download_models.ps1`
 
