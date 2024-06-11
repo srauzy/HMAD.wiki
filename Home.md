@@ -27,9 +27,9 @@ This wiki is organized as follows:
 
 If you make use of any part of the `HMAD` project source codes or results, please report the present url, i.e.  https://github.com/srauzy/HMAD, and cite the following references:
 
-Stéphane Rauzy and Aurélie Goujon, 2018, _Automatic annotation of facial actions from a video record: The case of eyebrows raising and frowning_, proceedings of the Workshop on Affects, Compagnons Artificiels et Interactions, WACAI 2018, Porquerolles, France. ([⟨hal-01769684⟩](https://hal.archives-ouvertes.fr/hal-01769684))
+Stéphane Rauzy and Aurélie Goujon, 2018, _Automatic annotation of facial actions from a video record: The case of eyebrows raising and frowning_, proceedings of the Workshop on Affects, Compagnons Artificiels et Interactions, WACAI 2018, Porquerolles, France. [⟨hal-01769684⟩](https://hal.archives-ouvertes.fr/hal-01769684)
 
-Stéphane Rauzy and Mary Amoyal, 2023, _Automatic tool to annotate smile intensities in conversational face-to-face interactions_, Gesture, Volume 21 (Issue 2-3), pp. 320-364 [⟨10.1075/gest.22012.rau⟩](https://dx.doi.org/10.1075/gest.22012.rau) [⟨hal-04194987⟩](https://hal.science/hal-04194987)
+Stéphane Rauzy and Mary Amoyal, 2023, _Automatic tool to annotate smile intensities in conversational face-to-face interactions_, Gesture, Volume 21 (Issue 2-3), pp. 320-364. [⟨10.1075/gest.22012.rau⟩](https://dx.doi.org/10.1075/gest.22012.rau) [⟨hal-04194987⟩](https://hal.science/hal-04194987)
 
 For the [`OpenFace` toolkit](https://github.com/TadasBaltrusaitis/OpenFace/wiki), please cite:
 
