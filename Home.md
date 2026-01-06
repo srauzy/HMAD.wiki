@@ -1,7 +1,7 @@
 ## `HMAD` project: Automatic Detection of Head Movements and Internal Facial Movements
 
 **Author:** Stéphane Rauzy, Aix Marseille University & CNRS, Laboratoire Parole et Language, Aix-en-Provence, France
-<br> **Scientific contributors:** Mary Amoyal (LPL, AMU), Aurélie Goujon (LPL, AMU), Stéphane Rauzy (LPL, CNRS & AMU)
+<br> **Scientific contributors:** Mary Amoyal (LPL, AMU), Auriane Boudin (LPL, AMU), Aurélie Goujon (LPL, AMU), Stéphane Rauzy (LPL, CNRS & AMU)
 
 The main objective of the `HMAD` project is to provide `R` scripts allowing to detect automatically head and facial movements from a video record. 
 
