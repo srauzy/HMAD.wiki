@@ -6,7 +6,7 @@ The `BAGMAD` commands are presented below. You will also find them in the `R` sc
 
 # Automatic annotations of the eye blinks and gaze direction
 
-It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environment, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)). In particular, the R object `hmad_object` because you already typed: 
+It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environment, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)). In particular, the R object `hmad_object` exists because you already typed: 
 
 > hmad_object <- lpl.R.dev.hmad.hmadObject.createDefaultHmadObject(HMAD_DIRECTORY, PROJECT_NAME, verbose)
 
