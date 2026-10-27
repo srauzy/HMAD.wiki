@@ -19,7 +19,7 @@ This wiki is organized as follows:
 
 * How to run `SMAD` scripts, which perform an automatic annotation of smiles activity following the SIS system (Smiling Intensity Scale, Gironzetti et al. (2016)). The SIS system proposes 5 levels of annotation, from no-smiling facial expression (level S0) to laughing smile (S4). The `SMAD` scripts allow also to create  `eaf` output file format editable with the `ELAN` software. `SMAD` scripts are presented page [[Run SMAD commands]].
 
-* How to run `BAGMAD` scripts, which perform an automatic annotation of eye blinks and gaze direction (i.e. whether the locutor is looking in the direction of the interlocutor or away) by using the AU45 action unit provided by OpenFace. The `BAGMAD` scripts allow also to create  `eaf` output file format editable with the `ELAN` software. `BAGMAD` scripts are presented page [[Run BAGMAD commands]].
+* How to run `BAGMAD` scripts, which perform an automatic annotation of eye blinks and gaze direction (i.e. whether the locutor is looking in the direction of the interlocutor or away) by using the AU45 action unit provided by OpenFace. The `BAGMAD` scripts allow you to create  `eaf` output file format editable with the `ELAN` software. `BAGMAD` scripts are presented page [[Run BAGMAD commands]].
 
 <img src="https://github.com/srauzy/HMAD/blob/master/images/OFtrack2.png" alt="OpenFaceVideo" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/lmopenfaceYM1.jpg" alt="HeadModel" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_bpryL.jpg" alt="boxplotResiduals" height="130px"/> <img src="https://github.com/srauzy/HMAD/blob/master/images/hmad_AD_elan_1c.jpg" alt="ElanHMADAnnotation" height="130px"/>
 
