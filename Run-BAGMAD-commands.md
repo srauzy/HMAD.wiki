@@ -14,11 +14,17 @@ If you have done all the job in a previous `R` session, that is also the command
 
 ### Compute the automatic blinks and gaze annotations and create output tables
 
-In order to annotate the video with blinks and gaze annotations, type in the `R` console:
+In order to annotate the video with blinks and gaze annotations, you need first to instantiate the 'media_file' variable which is the path of the video file. If your media file is in the default directory, you can retrieve its path by typing: 
+
+> PROJECT_DIRECTORY <- paste(HMAD_DIRECTORY, "projects", PROJECT_NAME, sep="/");
+> extension <- "mp4"; # The extension of your video file
+> media_file <- lpl.R.dev.hmad.hmadObject.getVideoFile(PROJECT_DIRECTORY, extension);
+
+Then type in the `R` console:
 
 > bmad <- lpl.R.dev.hmad.bagmadObject.createDefaultBagmadObject(HMAD_DIRECTORY, PROJECT_NAME, hmad_object, media_file, verbose); 
 
-where the 'media_file' variable is the path of the video file. This command generates 3 output files in the "projects/PROJECT_NAME/OPENFACE" folder:
+The command generates 3 output files in the "projects/PROJECT_NAME/OPENFACE" folder:
 
 * In the subfolder "bagmad/tables", the file `bmad.txt` contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated with the eye blink intervals. There is two labels for the **blink** column, **B** for the regular eye blinks, **P** if the pitch angle of the head is too negative (`pitch < - 25 degrees`) and that it is likely that OpenFace detects a false positive blink.
 
