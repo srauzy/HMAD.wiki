@@ -4,7 +4,7 @@ We explain how to run `BAGMAD` `R` scripts and the outputs they produce. It is a
 
 The `BAGMAD` commands are presented below. You will also find them in the `R` script file `HMADcommands.R` located in your `HMAD-master` directory.
 
-# Automatic annotations of the eye blinks
+# Automatic annotations of the eye blinks and gaze direction
 
 It is assumed that you have started a `R` or `RStudio` console, that you have already initialized `HMAD` paths and variables in the `R` environment, that you have created the video project, the OpenFace output and created the table of residuals (step 1 to 3 of the page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands)). In particular, the R object `hmad_object` because you already typed: 
 
@@ -18,7 +18,7 @@ In order to annotate the video with blinks and gaze annotations, type in the `R`
 
 > bmad <- lpl.R.dev.hmad.bagmadObject.createDefaultBagmadObject(HMAD_DIRECTORY, PROJECT_NAME, hmad_object, media_file, verbose); 
 
-This command generates 3 output files in the "projects/PROJECT_NAME/OPENFACE" folder:
+where the 'media_file' variable is the path of the video file. This command generates 3 output files in the "projects/PROJECT_NAME/OPENFACE" folder:
 
 * In the subfolder "bagmad/tables", the file `bmad.txt` contains a table of time intervals (with boundaries column **tmin** an column **tmax** in seconds) annotated with the eye blink intervals. There is two labels for the **blink** column, **B** for the regular eye blinks, **P** if the pitch angle of the head is too negative (`pitch < - 25 degrees`) and that it is likely that OpenFace detects a false positive blink.
 
