@@ -1,4 +1,4 @@
-The `BAGMAD` acronym stands for Blink And Gaze Movements Automatic Detection. The `BAGMAD`  `R` scripts allow to create from a video record an automatic annotation of eye blinks activity and gaze direction annotation. The gaze direction annotation propose two label : "eye contact" when the locutor looks in the direction of the locutor and "no eye contact" when he looks away.
+The `BAGMAD` acronym stands for Blink And Gaze Movements Automatic Detection. The `BAGMAD`  `R` scripts allow to create from a video record an automatic annotation of eye blinks activity and gaze direction annotation. The gaze direction annotation propose two labels : "eye contact" when the locutor looks in the direction of the locutor and "no eye contact" when he looks away.
 
 We explain how to run `BAGMAD` `R` scripts and the outputs they produce. It is assumed that you have already created a project corresponding to your video file and that you have performed the three steps described page [Run `HMAD` commands](https://github.com/srauzy/HMAD/wiki/Run-HMAD-commands). 
 
