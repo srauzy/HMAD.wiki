@@ -17,7 +17,9 @@ If you have done all the job in a previous `R` session, that is also the command
 In order to annotate the video with blinks and gaze annotations, you need first to instantiate the 'media_file' variable which is the path of the video file. If your media file is in the default directory, you can retrieve its path by typing: 
 
 > PROJECT_DIRECTORY <- paste(HMAD_DIRECTORY, "projects", PROJECT_NAME, sep="/");
+
 > extension <- "mp4"; # The extension of your video file
+
 > media_file <- lpl.R.dev.hmad.hmadObject.getVideoFile(PROJECT_DIRECTORY, extension);
 
 Then type in the `R` console:
